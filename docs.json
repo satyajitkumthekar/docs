@@ -79,7 +79,8 @@
             "pages": [
               "workouts/start-here",
               "workouts/upper-lower",
-              "workouts/full-body"
+              "workouts/full-body",
+              "workouts/dumbbells-only"
             ]
           }
         ],
