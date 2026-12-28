@@ -72,6 +72,11 @@
               "index",
               "blog/my-story"
             ]
+          },
+          {
+            "group": "Workouts",
+            "icon": "dumbbell",
+            "pages": []
           }
         ],
         "hidden": false
