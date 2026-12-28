@@ -72,6 +72,18 @@
               "index",
               "blog/my-story"
             ]
+          },
+          {
+            "group": "Workouts",
+            "icon": "dumbbell",
+            "pages": [
+              "workouts/start-here",
+              "workouts/upper-lower",
+              "workouts/full-body",
+              "workouts/dumbbells-only",
+              "workouts/kettlebell-only",
+              "workouts/floor-only"
+            ]
           }
         ],
         "hidden": false
