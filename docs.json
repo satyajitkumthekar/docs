@@ -78,7 +78,8 @@
             "icon": "dumbbell",
             "pages": [
               "workouts/start-here",
-              "workouts/upper-lower"
+              "workouts/upper-lower",
+              "workouts/full-body"
             ]
           }
         ],
