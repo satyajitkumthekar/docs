@@ -81,7 +81,8 @@
               "workouts/upper-lower",
               "workouts/full-body",
               "workouts/dumbbells-only",
-              "workouts/kettlebell-only"
+              "workouts/kettlebell-only",
+              "workouts/floor-only"
             ]
           }
         ],
