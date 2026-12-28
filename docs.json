@@ -77,7 +77,8 @@
             "group": "Workouts",
             "icon": "dumbbell",
             "pages": [
-              "workouts/start-here"
+              "workouts/start-here",
+              "workouts/upper-lower"
             ]
           }
         ],
