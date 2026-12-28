@@ -76,7 +76,9 @@
           {
             "group": "Workouts",
             "icon": "dumbbell",
-            "pages": []
+            "pages": [
+              "workouts/start-here"
+            ]
           }
         ],
         "hidden": false
